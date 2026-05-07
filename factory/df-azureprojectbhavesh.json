@@ -1,0 +1,15 @@
+{
+	"name": "df-azureprojectbhavesh",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "63082125-0776-455e-be57-fd73b43bac8e",
+		"tenantId": "65f4a7bf-7971-4833-b754-cc2dad7d41ea"
+	}
+}
